@@ -162,7 +162,7 @@ fun CustomerHomeScreen(
             ) {
                 Image(
                     painter = painterResource(id = R.drawable.img_hero_banner),
-                    contentDescription = "AstroConnect celestial consultation banner",
+                    contentDescription = "p3astro celestial consultation banner",
                     contentScale = ContentScale.Crop,
                     modifier = Modifier.fillMaxSize()
                 )

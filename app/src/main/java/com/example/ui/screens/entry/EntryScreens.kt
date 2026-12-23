@@ -110,7 +110,7 @@ fun SplashScreen(onFinished: () -> Unit) {
                     ) {
                         Image(
                             painter = painterResource(id = R.drawable.ic_astro_logo_src),
-                            contentDescription = "AstroConnect emblem",
+                            contentDescription = "p3astro emblem",
                             contentScale = ContentScale.Crop,
                             modifier = Modifier.fillMaxSize()
                         )
@@ -118,7 +118,7 @@ fun SplashScreen(onFinished: () -> Unit) {
                 }
                 Spacer(Modifier.height(26.dp))
                 Text(
-                    text = "AstroConnect",
+                    text = "p3astro",
                     style = MaterialTheme.typography.displayLarge,
                     color = Color.White,
                     letterSpacing = 0.5.sp
@@ -181,13 +181,13 @@ fun RoleSelectionScreen(onSelectRole: (UserRole) -> Unit) {
             ) {
                 Image(
                     painter = painterResource(id = R.drawable.ic_astro_logo_src),
-                    contentDescription = "AstroConnect",
+                    contentDescription = "p3astro",
                     contentScale = ContentScale.Crop
                 )
             }
             Spacer(Modifier.height(16.dp))
             Text(
-                text = "Welcome to AstroConnect",
+                text = "Welcome to p3astro",
                 style = MaterialTheme.typography.headlineLarge,
                 color = Color.White,
                 textAlign = TextAlign.Center

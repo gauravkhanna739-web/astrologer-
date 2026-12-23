@@ -127,7 +127,7 @@ fun AstrologerRegistrationScreen(
                             id = "app_${System.currentTimeMillis()}",
                             fullName = fullName.ifBlank { "Pt. Raghav Kulkarni" },
                             mobile = mobile,
-                            email = email.ifBlank { "applicant@astroconnect.demo" },
+                            email = email.ifBlank { "applicant@p3astro.demo" },
                             experienceYears = exp,
                             specialities = specs,
                             languages = langs,

@@ -62,7 +62,7 @@ fun AdminShell(
                         .padding(14.dp),
                     verticalArrangement = Arrangement.spacedBy(6.dp)
                 ) {
-                    Text("AstroConnect", style = MaterialTheme.typography.headlineSmall, color = Color.White, modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp))
+                    Text("p3astro", style = MaterialTheme.typography.headlineSmall, color = Color.White, modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp))
                     Text("ADMIN CONSOLE", style = MaterialTheme.typography.labelSmall, color = RadiantGold, modifier = Modifier.padding(horizontal = 8.dp))
                     Spacer(Modifier.height(10.dp))
                     adminNavItems.forEach { item ->

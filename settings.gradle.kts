@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "AstroConnect"
+rootProject.name = "p3astro"
 
 include(":app")
